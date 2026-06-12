@@ -1,0 +1,15 @@
+# Ignorar caché local de Visual Studio
+.vs/
+
+# Ignorar binarios y carpetas de compilación
+Debug/
+Release/
+x64/
+x86/
+
+# Ignorar archivos intermedios generados por el compilador de C++
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
